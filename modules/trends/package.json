@@ -1,0 +1,10 @@
+{
+  "name": "@aihot/trends",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./module.ts",
+    "./web": "./web.ts"
+  }
+}
