@@ -1,0 +1,240 @@
+{
+  "groups": [
+    {
+      "key": "company",
+      "name": "平台与出品方",
+      "blurb": "追踪头部平台、出海 App 与制作/模型公司的动作"
+    },
+    {
+      "key": "field",
+      "name": "题材与品类",
+      "blurb": "按题材和内容品类看：霸总、重生逆袭、漫剧、仿真人剧……"
+    },
+    {
+      "key": "genre",
+      "name": "内容与制作",
+      "blurb": "按内容形态与制作环节看：爆款、拆解、模型、降价、教程……"
+    }
+  ],
+  "topics": [
+    {
+      "slug": "hongguo",
+      "name": "红果短剧",
+      "group": "company",
+      "entityId": "hongguo",
+      "definition": "红果免费短剧/漫剧的分账规则、保底与激励、AI 剧政策、榜单与用户规模，以及它在免费短剧里的份额变化。"
+    },
+    {
+      "slug": "douyin",
+      "name": "抖音短剧",
+      "group": "company",
+      "entityId": "douyin",
+      "definition": "抖音短剧的创作者政策、投流与巨量引擎、新剧供给规模、审核治理与内容下架。"
+    },
+    {
+      "slug": "kuaishou",
+      "name": "快手",
+      "group": "company",
+      "entityId": "kuaishou",
+      "definition": "快手星芒短剧的计划与分账，以及快手在可灵、短剧出海上的动作。"
+    },
+    {
+      "slug": "bytedance",
+      "name": "字节跳动 / 番茄",
+      "group": "company",
+      "entityId": "bytedance",
+      "definition": "字节从番茄 IP、Seedance 生成到红果分发的全链路，以及 PineDrama、Melolo 等出海动作。"
+    },
+    {
+      "slug": "tencent",
+      "name": "腾讯",
+      "group": "company",
+      "entityId": "tencent",
+      "definition": "腾讯视频与十分剧场的短剧布局、绿泡泡短剧、混元在视频生成上的进展。"
+    },
+    {
+      "slug": "reelshort",
+      "name": "ReelShort",
+      "group": "company",
+      "entityId": "reelshort",
+      "definition": "枫叶互动 ReelShort 的海外份额、收入与爆款策略，以及短剧出海的竞争格局。"
+    },
+    {
+      "slug": "dramabox",
+      "name": "DramaBox / 点众",
+      "group": "company",
+      "entityId": "dramabox",
+      "definition": "点众科技旗下 DramaBox 的海外收入、投流与本地化打法，以及国内的精品短剧布局。"
+    },
+    {
+      "slug": "yuewen",
+      "name": "阅文 / IP 端",
+      "group": "company",
+      "entityId": "yuewen",
+      "definition": "阅文、中文在线等 IP 方的网文改编授权、AI 剧产能与播放成绩。"
+    },
+    {
+      "slug": "kling",
+      "name": "可灵 Kling",
+      "group": "company",
+      "entityId": "kling",
+      "definition": "快手可灵的版本迭代、控镜与一致性能力、按时长计费的价格，以及短剧场景里的用法。"
+    },
+    {
+      "slug": "jimeng",
+      "name": "即梦 Seedance",
+      "group": "company",
+      "entityId": "jimeng",
+      "definition": "字节即梦 Seedance 的能力与定价、与剪映的集成、短剧工作室等生产工具的更新。"
+    },
+    {
+      "slug": "hailuo",
+      "name": "海螺 Hailuo",
+      "group": "company",
+      "entityId": "hailuo",
+      "definition": "MiniMax 海螺在单次时长、性价比与量产场景上的进展。"
+    },
+    {
+      "slug": "vidu",
+      "name": "Vidu",
+      "group": "company",
+      "entityId": "vidu",
+      "definition": "生数科技 Vidu 的多主体一致性与低价批量路线，以及它在预算敏感团队里的位置。"
+    },
+    {
+      "slug": "bawang",
+      "name": "霸总",
+      "group": "field",
+      "tags": [
+        "霸总"
+      ],
+      "definition": "霸总题材的爆款动向、人设公式、出海改编与审美变化。"
+    },
+    {
+      "slug": "fuchou",
+      "name": "复仇",
+      "group": "field",
+      "tags": [
+        "复仇",
+        "重生逆袭"
+      ],
+      "definition": "复仇与重生逆袭题材的钩子设计、爽点节奏和爆款案例。"
+    },
+    {
+      "slug": "family-real",
+      "name": "家庭现实",
+      "group": "field",
+      "tags": [
+        "家庭现实",
+        "甜宠",
+        "年代怀旧"
+      ],
+      "definition": "现实家庭、年代怀旧、甜宠等女频主线的题材迁移与观众结构变化。"
+    },
+    {
+      "slug": "guofeng",
+      "name": "古装玄幻",
+      "group": "field",
+      "tags": [
+        "古装",
+        "玄幻修真",
+        "悬疑"
+      ],
+      "definition": "古装、玄幻修真、悬疑这些重设定的题材在 AI 剧与漫剧里的表现。"
+    },
+    {
+      "slug": "manju",
+      "name": "漫剧",
+      "group": "field",
+      "tags": [
+        "漫剧",
+        "仿真人AI剧"
+      ],
+      "definition": "漫剧与仿真人 AI 剧的成本结构、产能、爆款率与平台扶持。"
+    },
+    {
+      "slug": "female",
+      "name": "女频",
+      "group": "field",
+      "tags": [
+        "女频",
+        "银发"
+      ],
+      "definition": "女频与银发用户的题材偏好、情绪投射和付费/观看习惯。"
+    },
+    {
+      "slug": "chuhai",
+      "name": "出海",
+      "group": "field",
+      "tags": [
+        "出海"
+      ],
+      "definition": "短剧出海的地区、App、本地化与投流打法，以及海外市场格局。"
+    },
+    {
+      "slug": "hits",
+      "name": "爆款",
+      "group": "genre",
+      "tags": [
+        "爆款",
+        "榜单/数据"
+      ],
+      "definition": "热播与收入榜的变动，破亿作品的成绩、分账与回本情况。"
+    },
+    {
+      "slug": "breakdown",
+      "name": "拆解",
+      "group": "genre",
+      "tags": [
+        "拆解"
+      ],
+      "definition": "对剧本结构、角色与情感曲线的拆解分析。"
+    },
+    {
+      "slug": "model-releases",
+      "name": "模型发布",
+      "group": "genre",
+      "tags": [
+        "模型发布"
+      ],
+      "definition": "各代视频/图像/音频生成模型的发布、能力与开放方式。"
+    },
+    {
+      "slug": "pricing",
+      "name": "降价与成本",
+      "group": "genre",
+      "tags": [
+        "降价/成本"
+      ],
+      "definition": "AI 视频与生成平台的定价调整、免费额度、会员档位与 API 计费变化。"
+    },
+    {
+      "slug": "craft",
+      "name": "制作与技巧",
+      "group": "genre",
+      "tags": [
+        "教程/实践"
+      ],
+      "definition": "分镜、提示词、角色一致性、口型配音、后期与工作流的实操方法。"
+    },
+    {
+      "slug": "policy",
+      "name": "政策监管",
+      "group": "genre",
+      "tags": [
+        "政策/监管"
+      ],
+      "definition": "备案、审核、AI 标识、版权与盗脸治理等监管动向。"
+    },
+    {
+      "slug": "industry",
+      "name": "行业动态",
+      "group": "genre",
+      "tags": [
+        "行业动态",
+        "融资/并购"
+      ],
+      "definition": "投流买量、融资并购、人事与竞争格局的变化。"
+    }
+  ]
+}
