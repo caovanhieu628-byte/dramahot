@@ -1,0 +1,14 @@
+{
+  "name": "@aihot/drama-buzz",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./module.ts",
+    "./web": "./web.ts",
+    "./server": "./server.ts"
+  },
+  "dependencies": {
+    "zod": "4.6.6"
+  }
+}
