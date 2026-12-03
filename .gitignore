@@ -1,0 +1,37 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.cache/
+.DS_Store
+.data/
+
+# Web production build
+apps/web/build/
+apps/web/.react-router/
+
+# Font package unpacked to regenerate the report nameplates (docs/customize.md)
+package/
+fontsource-noto-sans-sc-*.tgz
+
+# 本地安装失败留下的临时依赖副本（一次性排障用）
+node_modules_broken/
+
+# 抓取日志
+logs/
+
+# 换 Node 版本时留下的旧依赖副本（一次性排障用）
+node_modules_n22/
+
+# 走势页实机截图（一次性检查产物）
+.workbuddy/shots/
+
+
+
+# 便携运行时（Node/PostgreSQL 二进制，体积大、可重新下载）
+.runtimes/
+
+# 静态看板产物（可随时用 scripts/build-static-board.mjs 重新生成）
+dramahot-static/
+dramahot-static-preview.png
