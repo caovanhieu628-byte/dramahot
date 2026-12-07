@@ -12,6 +12,7 @@
 - [精选全文 RSS（按需）](http://172.17.71.100:3000/feed/full.xml): 最新 50 条 DramaHOT 精选；允许转载的来源会直接附上全文，其余提供摘要与阅读链接。
 - [全部动态 RSS](http://172.17.71.100:3000/feed/all.xml): 最近 7 天发布的短剧动态，按发布时间倒序，已过滤重复和低价值内容。
 - [日报 RSS](http://172.17.71.100:3000/feed/daily.xml): DramaHOT 每天 08:00（北京时间）发布的精编日报，保留最近 30 期。
+- [周报 RSS](http://172.17.71.100:3000/feed/weekly.xml): DramaHOT 每周一 10:00（北京时间）发布的周报：整理自上周日报的大事，按栏目归类并附总述，保留最近 12 期。
 - [分类 RSS](http://172.17.71.100:3000/feed/category/breakdown.xml): 按分类订阅精选，slug 支持 industry / platform / models / hits / breakdown / craft
 - [OpenAPI 规范](http://172.17.71.100:3000/openapi-v1.json): REST API 的机器可读定义（版本 4.0.0，路径是 /api/v1）
 - [公开 API · 最近资讯](http://172.17.71.100:3000/api/v1/items): JSON，支持 mode=selected/all、window=24h/7d、by=timeline/published（时间口径：默认与网页一致的时间轴，对账原文发布时间用 published）、category、q、limit 与 cursor
@@ -19,6 +20,8 @@
 - [公开 API · 事件详情](http://172.17.71.100:3000/api/v1/stories/{publicId}): 事件报道时间线 + 随演化更新的 AI 综述；publicId 只来自 hot-topics 的 storyPublicId 或事件间引用，不要猜测
 - [公开 API · 最新日报](http://172.17.71.100:3000/api/v1/dailies/latest): 最新一期结构化日报
 - [公开 API · 日报列表](http://172.17.71.100:3000/api/v1/dailies): 历史日报索引；指定日期使用 /api/v1/dailies/{YYYY-MM-DD}。撤稿会移除引用，缓存过期后须带 If-None-Match 验证更新
+- [公开 API · 最新周报](http://172.17.71.100:3000/api/v1/weeklies/latest): 最新一期结构化周报：头条、总述、按栏目分好的一周重点（从当周日报中选出）
+- [公开 API · 周报列表](http://172.17.71.100:3000/api/v1/weeklies): 历史周报索引；指定一周使用 /api/v1/weeklies/{YYYY-Www}（ISO 周，例如 2026-W39）
 - [公开 API · 当前全部精选](http://172.17.71.100:3000/api/v1/selected/snapshot): 首次完整快照；后续使用响应 cursor 调 selected/changes
 - [公开 API · 精选增量](http://172.17.71.100:3000/api/v1/selected/changes): 只返回新增、修改和撤选，不按发布时间猜窗口
 - [使用规则](http://172.17.71.100:3000/terms)
@@ -38,6 +41,7 @@
 - [全部动态](http://172.17.71.100:3000/all): 全量短剧资讯流，可按分类筛选
 - [短剧日报](http://172.17.71.100:3000/daily): 每日短剧行业精编汇总
 - [日报存档](http://172.17.71.100:3000/daily/archive): 历史短剧日报归档
+- [短剧周报](http://172.17.71.100:3000/weekly): 每周短剧行业综合回顾（含往期）；也可用 /api/v1/weeklies、给 Agent 的 /api/v1/agent/weekly、MCP 工具 dramahot_get_weekly 读取，或用 /feed/weekly.xml 订阅
 - [主题](http://172.17.71.100:3000/topics): 按平台与出品方、题材与品类、内容与制作追踪短剧最新动态（4 个主题，下一节逐个列出）
 
 ## 主题：各公司与题材与品类的最新动态
