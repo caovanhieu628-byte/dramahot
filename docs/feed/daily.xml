@@ -2,114 +2,114 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>DramaHOT 日报</title>
-    <link>http://172.17.71.100:3000/daily</link>
+    <link>https://caovanhieu628-byte.github.io/dramahot/daily</link>
     <description>DramaHOT 每天 08:00（北京时间）发布的精编日报，保留最近 30 期。</description>
     <language>zh-CN</language>
-    <atom:link href="http://172.17.71.100:3000/feed/daily.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://caovanhieu628-byte.github.io/dramahot/feed/daily.xml" rel="self" type="application/rss+xml" />
     <ttl>30</ttl>
-    <generator>DramaHOT (http://172.17.71.100:3000/agent)</generator>
+    <generator>DramaHOT (https://caovanhieu628-byte.github.io/dramahot/agent)</generator>
     <item>
       <title><![CDATA[DramaHOT 日报 · 2026-12-08 — 阿里巴巴推出 AI 视频生成模型 HappyWan，单次直出 45 秒、API 最低每秒 0.3 元]]></title>
-      <link>http://172.17.71.100:3000/daily/2026-12-08</link>
+      <link>https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-08</link>
       <description><![CDATA[<p>阿里巴巴推出新一代 AI 视频生成模型 HappyWan，支持单次原生生成最长 45 秒视频，一次最多接收 70 个参考素材。API 价格最低每秒 0.3 元，按 45 秒计算一段成片 13.5 元起。模型已在官网、千问 AI 平台、千问办公、千问 App、LibTV 及 Flova 上线，支持数十种语言与时间戳精准编辑。</p>
 <p><strong>行业热点</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/f5xrc4m2t4vzgrtqt02rkwxqv">TikTok短剧2026年10月总分成突破3500万美元，新增优质与付费激励</a></li><li><a href="http://172.17.71.100:3000/items/u9v0e0nl6ge9e5nra7l8s1hcd">万兴科技唐芳鑫复盘AI短剧：24万部里727部破亿，门槛降了赚钱没降</a></li><li><a href="http://172.17.71.100:3000/items/l7ow290qn5ghepgkccerqf9yr">《丑狐》爆火背后：AI短剧的OPC一人公司现象观察</a></li><li><a href="http://172.17.71.100:3000/items/z4j6myeofsre6rpwctc7e20oe">互动影游2026年市场规模约18亿至20亿元，抖音快手优酷网易天马推保底政策</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/f5xrc4m2t4vzgrtqt02rkwxqv">TikTok短剧2026年10月总分成突破3500万美元，新增优质与付费激励</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/u9v0e0nl6ge9e5nra7l8s1hcd">万兴科技唐芳鑫复盘AI短剧：24万部里727部破亿，门槛降了赚钱没降</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/l7ow290qn5ghepgkccerqf9yr">《丑狐》爆火背后：AI短剧的OPC一人公司现象观察</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/z4j6myeofsre6rpwctc7e20oe">互动影游2026年市场规模约18亿至20亿元，抖音快手优酷网易天马推保底政策</a></li></ul>
 <p><strong>平台与成本</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/zwj3dwhx1pd7xkm7v12rlygji">Sand.ai 开放 MAGI-2 视频生成 API，1080P 每秒 0.5 元、Batch API 每秒 0.3 元</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/zwj3dwhx1pd7xkm7v12rlygji">Sand.ai 开放 MAGI-2 视频生成 API，1080P 每秒 0.5 元、Batch API 每秒 0.3 元</a></li></ul>
 <p><strong>视频与生成模型</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/h5wzr59xh5ztcby2dl74arv4c">阿里巴巴推出 AI 视频生成模型 HappyWan，单次直出 45 秒、API 最低每秒 0.3 元</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/h5wzr59xh5ztcby2dl74arv4c">阿里巴巴推出 AI 视频生成模型 HappyWan，单次直出 45 秒、API 最低每秒 0.3 元</a></li></ul>
 <p><strong>爆款与拆解</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/kz3htc7suf6lfdtbf4nq673al">AI短片《台风张桂兰》快手一周播放近2亿，两人团队完成</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/kz3htc7suf6lfdtbf4nq673al">AI短片《台风张桂兰》快手一周播放近2亿，两人团队完成</a></li></ul>
 <p><strong>制作与技巧</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/cbeg1b8slnh7f478fbgwpisk4">从《姜子牙》到《疍家风云》：李炜用可灵AI做百分钟动画长片的工作流</a></li></ul>
-<p>via DramaHOT · <a href="http://172.17.71.100:3000/daily/2026-12-08">http://172.17.71.100:3000/daily/2026-12-08</a></p>]]></description>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/cbeg1b8slnh7f478fbgwpisk4">从《姜子牙》到《疍家风云》：李炜用可灵AI做百分钟动画长片的工作流</a></li></ul>
+<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-08">https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-08</a></p>]]></description>
       <pubDate>Tue, 08 Dec 2026 00:00:16 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-12-08</guid>
-      <author>noreply@172.17.71.100 (DramaHOT)</author>
+      <author>noreply@caovanhieu628-byte.github.io (DramaHOT)</author>
     </item>
     <item>
       <title><![CDATA[DramaHOT 日报 · 2026-12-07 — 红果短剧撤下重生、穿越等题材标签，响应广电总局微短剧治理要求]]></title>
-      <link>http://172.17.71.100:3000/daily/2026-12-07</link>
+      <link>https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-07</link>
       <description><![CDATA[<p>12月5日红果短剧App搜索导航已不再显示“重生”“穿越”等题材标签，热播榜筛选中“霸总”“逆袭”“甜宠”等30余个同质化标签也被移除，仅保留都市日常、马甲、穿书等常规分类。这一变化发生在广电总局12月1日微短剧专项治理推进会之后，会上要求不得在导航页和分类中设置同质化关键词。推进会通报，今年以来全网下线有害低俗微短剧19.5万部次，清理同质化作品28万部次。</p>
 <p><strong>行业热点</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/zl5jipf3rj9w1r7dg6kwaj7zn">红果短剧撤下重生、穿越等题材标签，响应广电总局微短剧治理要求</a></li><li><a href="http://172.17.71.100:3000/items/aopsph6wdqrwv0k5ofoyp12hu">DataEye 报告称 98.7% 的 AI 短剧创作者亏损，投流费占流水 80% 至 90%</a></li></ul>
-<p>via DramaHOT · <a href="http://172.17.71.100:3000/daily/2026-12-07">http://172.17.71.100:3000/daily/2026-12-07</a></p>]]></description>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/zl5jipf3rj9w1r7dg6kwaj7zn">红果短剧撤下重生、穿越等题材标签，响应广电总局微短剧治理要求</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/aopsph6wdqrwv0k5ofoyp12hu">DataEye 报告称 98.7% 的 AI 短剧创作者亏损，投流费占流水 80% 至 90%</a></li></ul>
+<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-07">https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-07</a></p>]]></description>
       <pubDate>Mon, 07 Dec 2026 00:00:18 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-12-07</guid>
-      <author>noreply@172.17.71.100 (DramaHOT)</author>
+      <author>noreply@caovanhieu628-byte.github.io (DramaHOT)</author>
     </item>
     <item>
       <title><![CDATA[DramaHOT 日报 · 2026-12-06 — 广电总局启动微短剧专项治理，红果下架霸总重生题材并酝酿配额制]]></title>
-      <link>http://172.17.71.100:3000/daily/2026-12-06</link>
+      <link>https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-06</link>
       <description><![CDATA[<p>12月1日广电总局部署新一轮微短剧专项治理，要求降低霸总、重生、逆袭等题材占比，并将治理范围延伸至算法推荐、用户沉迷和UGC内容审核。多位制作方称红果暂未出台新规范，但用户收藏夹中大量相关题材作品已下架，业内流传平台可能实行配额制控制上线数量。QuestMobile数据显示，截至2026年7月红果短剧日活1.68亿，同比增长107%，超过爱奇艺、优酷、腾讯视频、芒果TV四家日活之和。</p>
 <p><strong>行业热点</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/ftw3yvxp4e45fc5gfj0844zdz">广电总局启动微短剧专项治理，红果下架霸总重生题材并酝酿配额制</a></li><li><a href="http://172.17.71.100:3000/items/i4pilndraa1t75k7m2dku0uj6">4亿是流水、98.7%在亏：AI短剧谁在赚钱</a></li><li><a href="http://172.17.71.100:3000/items/xjdeucgo6yc77n5qi1fwmdf7a">DataEye 报告海外短剧市场规模近 100 亿美元，DramaBox 称利润更难做</a></li><li><a href="http://172.17.71.100:3000/items/xqzpq8qxytr9384605u3857cq">广电总局短剧新政后，八位从业者谈全量人审与出海自救</a></li><li><a href="http://172.17.71.100:3000/items/yms8n1otm3mqnlfdnyq9fxdbt">2026年AI短剧：狂欢、清场与还债</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/ftw3yvxp4e45fc5gfj0844zdz">广电总局启动微短剧专项治理，红果下架霸总重生题材并酝酿配额制</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/i4pilndraa1t75k7m2dku0uj6">4亿是流水、98.7%在亏：AI短剧谁在赚钱</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/xjdeucgo6yc77n5qi1fwmdf7a">DataEye 报告海外短剧市场规模近 100 亿美元，DramaBox 称利润更难做</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/xqzpq8qxytr9384605u3857cq">广电总局短剧新政后，八位从业者谈全量人审与出海自救</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/yms8n1otm3mqnlfdnyq9fxdbt">2026年AI短剧：狂欢、清场与还债</a></li></ul>
 <p><strong>视频与生成模型</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/k3hzregjzpoix8qblb45jxrxn">炫佳发布视频大模型 Kino 3.0，B 轮融资收官超 2 亿元</a></li></ul>
-<p>via DramaHOT · <a href="http://172.17.71.100:3000/daily/2026-12-06">http://172.17.71.100:3000/daily/2026-12-06</a></p>]]></description>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/k3hzregjzpoix8qblb45jxrxn">炫佳发布视频大模型 Kino 3.0，B 轮融资收官超 2 亿元</a></li></ul>
+<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-06">https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-06</a></p>]]></description>
       <pubDate>Sun, 06 Dec 2026 00:00:20 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-12-06</guid>
-      <author>noreply@172.17.71.100 (DramaHOT)</author>
+      <author>noreply@caovanhieu628-byte.github.io (DramaHOT)</author>
     </item>
     <item>
       <title><![CDATA[DramaHOT 日报 · 2026-12-05 — 安徽28岁美术教师一人做出AI短剧《卿本红尘却相宜》，红果两季播放超6亿]]></title>
-      <link>http://172.17.71.100:3000/daily/2026-12-05</link>
+      <link>https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-05</link>
       <description><![CDATA[<p>AI短剧《卿本红尘却相宜》在红果两季播放量累计超6亿，站内热度突破5400万，编剧、分镜、出图、后期均由安徽淮南28岁美术教师金铭一人完成。第一季9月20日左右开工、10月底上线，共103集、总时长170多分钟，制作期间平均每天产出4到5分钟成片。金铭称角色靠标准设定图保持脸部一致，微表情和打光则靠细化提示词反复调整。</p>
 <p><strong>行业热点</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/rlbkwulpcor7reu4d4xmy8xps">火山引擎整治Seedance API转售，点名五家公司并设最高100%违约金</a></li><li><a href="http://172.17.71.100:3000/items/czlbru5fmktpw56y77pvdlsfn">Netflix砍掉20部互动特辑，中国大厂密集下场互动剧</a></li><li><a href="http://172.17.71.100:3000/items/mdr64oo61gd5bni77izjjk5jw">36氪访谈：AI互动内容能否接棒AI短剧成为下一个爆款品类</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/rlbkwulpcor7reu4d4xmy8xps">火山引擎整治Seedance API转售，点名五家公司并设最高100%违约金</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/czlbru5fmktpw56y77pvdlsfn">Netflix砍掉20部互动特辑，中国大厂密集下场互动剧</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/mdr64oo61gd5bni77izjjk5jw">36氪访谈：AI互动内容能否接棒AI短剧成为下一个爆款品类</a></li></ul>
 <p><strong>平台与成本</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/p2fwjeiegbag8iwbi59tfhymg">即梦上线桌面客户端，支持批量生成与ComfyUI等工具联动</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/p2fwjeiegbag8iwbi59tfhymg">即梦上线桌面客户端，支持批量生成与ComfyUI等工具联动</a></li></ul>
 <p><strong>视频与生成模型</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/psvb5if0uizw1knrvwx065adx">MiniMax 发布 2.74 万亿参数 M4 大模型，实测对比 GPT 与 Claude</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/psvb5if0uizw1knrvwx065adx">MiniMax 发布 2.74 万亿参数 M4 大模型，实测对比 GPT 与 Claude</a></li></ul>
 <p><strong>爆款与拆解</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/bsmk9plk2uhtx01a8o4r5a2ib">安徽28岁美术教师一人做出AI短剧《卿本红尘却相宜》，红果两季播放超6亿</a></li><li><a href="http://172.17.71.100:3000/items/b325a9gmrdfnntiwcqpjrk8uw">对话《长生无忌》制作人小安：一个人用AI做74集漫剧怎么赚钱</a></li><li><a href="http://172.17.71.100:3000/items/opwer3cb23ltgff07o1ohdt52">《丑狐》出圈给AI短剧创作出了新考题</a></li></ul>
-<p>via DramaHOT · <a href="http://172.17.71.100:3000/daily/2026-12-05">http://172.17.71.100:3000/daily/2026-12-05</a></p>]]></description>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/bsmk9plk2uhtx01a8o4r5a2ib">安徽28岁美术教师一人做出AI短剧《卿本红尘却相宜》，红果两季播放超6亿</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/b325a9gmrdfnntiwcqpjrk8uw">对话《长生无忌》制作人小安：一个人用AI做74集漫剧怎么赚钱</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/opwer3cb23ltgff07o1ohdt52">《丑狐》出圈给AI短剧创作出了新考题</a></li></ul>
+<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-05">https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-05</a></p>]]></description>
       <pubDate>Sat, 05 Dec 2026 00:00:22 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-12-05</guid>
-      <author>noreply@172.17.71.100 (DramaHOT)</author>
+      <author>noreply@caovanhieu628-byte.github.io (DramaHOT)</author>
     </item>
     <item>
       <title><![CDATA[DramaHOT 日报 · 2026-12-04 — 广电总局微短剧专项治理后，AI短剧产业链承压]]></title>
-      <link>http://172.17.71.100:3000/daily/2026-12-04</link>
+      <link>https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-04</link>
       <description><![CDATA[<p>12月1日国家广播电视总局召开微短剧专项治理推进会，就题材同质化、个人上传作品管理和内容审核作出部署，部分从业者称6号前暂停发布新剧。治理要求个人通过专门入口上传并落实“凡播必审”“全量人审”，制作机构需重新评估上线效率与资金占用。DataEye数据显示今年10月抖音端上线原生AI剧、漫剧5.68万部，不到2%的作品贡献近七成新剧播放增量。</p>
 <p><strong>行业热点</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/mx65ige775m2ckkye0ew26jmg">广电总局微短剧专项治理后，AI短剧产业链承压</a></li><li><a href="http://172.17.71.100:3000/items/igp5ax3ljix0geqoi7mn818qs">广电总局微短剧专项治理推进会后，短剧行业进入减量提质阵痛期</a></li><li><a href="http://172.17.71.100:3000/items/nwekg4sd14qmvfwik6cluq2tl">字节拆解即梦：剪映系划归支颖，模型团队向Seedance负责人汇报</a></li><li><a href="http://172.17.71.100:3000/items/sdra0m98ii1s2m3j03hkmrs4g">微短剧新规落地，传九州文化裁员80%并缩减两层办公区</a></li><li><a href="http://172.17.71.100:3000/items/cuhnfvt74hpthw38e6uvkq2nd">淘宝、京东、快手加码短剧带货，《微短剧发展管理办法》施行后转向合规精耕</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/mx65ige775m2ckkye0ew26jmg">广电总局微短剧专项治理后，AI短剧产业链承压</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/igp5ax3ljix0geqoi7mn818qs">广电总局微短剧专项治理推进会后，短剧行业进入减量提质阵痛期</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/nwekg4sd14qmvfwik6cluq2tl">字节拆解即梦：剪映系划归支颖，模型团队向Seedance负责人汇报</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/sdra0m98ii1s2m3j03hkmrs4g">微短剧新规落地，传九州文化裁员80%并缩减两层办公区</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/cuhnfvt74hpthw38e6uvkq2nd">淘宝、京东、快手加码短剧带货，《微短剧发展管理办法》施行后转向合规精耕</a></li></ul>
 <p><strong>平台与成本</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/zr0iujydjitugecjt6yq8vwc5">LibTV 推出桌面端 LibTV Desktop，实测素材直连、Agent 调用与团队协作</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/zr0iujydjitugecjt6yq8vwc5">LibTV 推出桌面端 LibTV Desktop，实测素材直连、Agent 调用与团队协作</a></li></ul>
 <p><strong>爆款与拆解</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/n6defvvqyqw9ecsgqia3kdb59">老套路受限之后，AI短剧的四个新方向</a></li><li><a href="http://172.17.71.100:3000/items/ek1bd0q4um2efv68hdx6qye2b">一个IP改编30多次，同IP短剧播放与收藏差距有多大</a></li></ul>
-<p>via DramaHOT · <a href="http://172.17.71.100:3000/daily/2026-12-04">http://172.17.71.100:3000/daily/2026-12-04</a></p>]]></description>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/n6defvvqyqw9ecsgqia3kdb59">老套路受限之后，AI短剧的四个新方向</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/ek1bd0q4um2efv68hdx6qye2b">一个IP改编30多次，同IP短剧播放与收藏差距有多大</a></li></ul>
+<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-04">https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-04</a></p>]]></description>
       <pubDate>Fri, 04 Dec 2026 00:17:25 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-12-04</guid>
-      <author>noreply@172.17.71.100 (DramaHOT)</author>
+      <author>noreply@caovanhieu628-byte.github.io (DramaHOT)</author>
     </item>
     <item>
       <title><![CDATA[DramaHOT 日报 · 2026-12-03 — 广电总局部署微短剧专项治理，要求大幅降低霸总、重生、逆袭、甜宠、穿越内容占比]]></title>
-      <link>http://172.17.71.100:3000/daily/2026-12-03</link>
+      <link>https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-03</link>
       <description><![CDATA[<p>12月1日国家广播电视总局召开微短剧专项治理推进会，部署八个方面重点治理举措，要求大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比，并严控同质化题材在榜数量、推荐算法不得优先推送。会议披露今年以来全网下线有害低俗微短剧19.5万部次、清理同质化作品28万部次，并要求年底前全量取消“看剧送现金”功能、落实“凡播必审”“全量人审”。抖音（红果短剧）、腾讯、快手等平台负责人参会并发言。</p>
 <p><strong>行业热点</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/ue8kzvc7b0du3uqgmulp1tgv0">广电总局部署微短剧专项治理，要求大幅降低霸总、重生、逆袭、甜宠、穿越内容占比</a></li><li><a href="http://172.17.71.100:3000/items/r3s339ii9yftt0uukx9gg7lhu">网传红果短剧被约谈，15万部作品面临下架、日审核配额降至500部</a></li><li><a href="http://172.17.71.100:3000/items/j7v0adg5on5xasz0tndnvnwvg">TikTok 连发三份短剧公告，治理 AI 换脸、IP 侵权与洗稿同质化</a></li><li><a href="http://172.17.71.100:3000/items/z58hzsh8uboxcs9yv6ju3au3b">AI短剧出海集体押注巴西：平台数据、本土化难点与合规门槛</a></li><li><a href="http://172.17.71.100:3000/items/ns3r043ophx0e52lw0xy6ka1e">网传短剧、漫剧将纳入版号管控并分配平台上新配额</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/ue8kzvc7b0du3uqgmulp1tgv0">广电总局部署微短剧专项治理，要求大幅降低霸总、重生、逆袭、甜宠、穿越内容占比</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/r3s339ii9yftt0uukx9gg7lhu">网传红果短剧被约谈，15万部作品面临下架、日审核配额降至500部</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/j7v0adg5on5xasz0tndnvnwvg">TikTok 连发三份短剧公告，治理 AI 换脸、IP 侵权与洗稿同质化</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/z58hzsh8uboxcs9yv6ju3au3b">AI短剧出海集体押注巴西：平台数据、本土化难点与合规门槛</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/ns3r043ophx0e52lw0xy6ka1e">网传短剧、漫剧将纳入版号管控并分配平台上新配额</a></li></ul>
 <p><strong>爆款与拆解</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/c69ubn3l2qerhumr3c0mx9r26">AI短剧《持械入宋》为何成为全民爆款</a></li><li><a href="http://172.17.71.100:3000/items/iy9uo23poa0i75vfw2hbrrh93">四川青年苏靖洋手搓AI短剧《NOVA：新星》红果抖音播放破7.6亿</a></li></ul>
-<p>via DramaHOT · <a href="http://172.17.71.100:3000/daily/2026-12-03">http://172.17.71.100:3000/daily/2026-12-03</a></p>]]></description>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/c69ubn3l2qerhumr3c0mx9r26">AI短剧《持械入宋》为何成为全民爆款</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/iy9uo23poa0i75vfw2hbrrh93">四川青年苏靖洋手搓AI短剧《NOVA：新星》红果抖音播放破7.6亿</a></li></ul>
+<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-03">https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-03</a></p>]]></description>
       <pubDate>Thu, 03 Dec 2026 00:00:20 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-12-03</guid>
-      <author>noreply@172.17.71.100 (DramaHOT)</author>
+      <author>noreply@caovanhieu628-byte.github.io (DramaHOT)</author>
     </item>
     <item>
       <title><![CDATA[DramaHOT 日报 · 2026-12-02 — 雷峰网实测 Sand.ai MAGI-2：四单商单与 12 条片子的成本账]]></title>
-      <link>http://172.17.71.100:3000/daily/2026-12-02</link>
+      <link>https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-02</link>
       <description><![CDATA[<p>雷峰网在 LibTV 上实测 Sand.ai 新发布的视频模型 MAGI-2，用广告、口播、对手戏和改稿四单模拟商单，12 条片子共 225 秒只生成 14 次，按每秒 0.5 元刊例价合计 112.5 元。四条写明切点的片子共 26 个切点全部对上，平均偏差约 0.1 秒，换主播后台词与换景节奏保持不变。短板是风格化改稿不彻底、复杂场景大块文字会乱、长对白偶尔晚一个镜头。</p>
 <p><strong>行业热点</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/g8ysffqa8yes61780auq64r34">杭州壹横壹竖AI漫剧爆款后裁员，百人团队缩至30余人</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/g8ysffqa8yes61780auq64r34">杭州壹横壹竖AI漫剧爆款后裁员，百人团队缩至30余人</a></li></ul>
 <p><strong>视频与生成模型</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/undm8ns59pjg1nb7jnmuafvz8">雷峰网实测 Sand.ai MAGI-2：四单商单与 12 条片子的成本账</a></li><li><a href="http://172.17.71.100:3000/items/pbel767p2rtn88hw8k0l05tqu">Seed Audio 1.5 发布：支持视频参考改声音，作者实测五大场景</a></li><li><a href="http://172.17.71.100:3000/items/a1k9mcryahaldg6kb1gvmqx8l">字节火山引擎推出豆包语音合成模型 Seed TTS 3.0</a></li></ul>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/undm8ns59pjg1nb7jnmuafvz8">雷峰网实测 Sand.ai MAGI-2：四单商单与 12 条片子的成本账</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/pbel767p2rtn88hw8k0l05tqu">Seed Audio 1.5 发布：支持视频参考改声音，作者实测五大场景</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/a1k9mcryahaldg6kb1gvmqx8l">字节火山引擎推出豆包语音合成模型 Seed TTS 3.0</a></li></ul>
 <p><strong>爆款与拆解</strong></p>
-<ul><li><a href="http://172.17.71.100:3000/items/tv03xo78gqhddr9vjqsh1j5ss">AI短剧《丑狐》上线3天播放破亿，一人包揽全流程</a></li><li><a href="http://172.17.71.100:3000/items/b5ih64sbc1nl6q3okv654bqf5">4人团队AI互动影游《幸存者笔记》上线两月流水超150万元并回本</a></li></ul>
-<p>via DramaHOT · <a href="http://172.17.71.100:3000/daily/2026-12-02">http://172.17.71.100:3000/daily/2026-12-02</a></p>]]></description>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/tv03xo78gqhddr9vjqsh1j5ss">AI短剧《丑狐》上线3天播放破亿，一人包揽全流程</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/b5ih64sbc1nl6q3okv654bqf5">4人团队AI互动影游《幸存者笔记》上线两月流水超150万元并回本</a></li></ul>
+<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-02">https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-02</a></p>]]></description>
       <pubDate>Tue, 01 Dec 2026 08:24:47 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-12-02</guid>
-      <author>noreply@172.17.71.100 (DramaHOT)</author>
+      <author>noreply@caovanhieu628-byte.github.io (DramaHOT)</author>
     </item>
   </channel>
 </rss>

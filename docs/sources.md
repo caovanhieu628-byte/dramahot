@@ -154,23 +154,23 @@ http.createServer((req, res) => {
 
 ```json
 {
-  "url": "http://127.0.0.1:8787/news.html",
+  "url": "https://caovanhieu628-byte.github.io/dramahot/news.html",
   "parseMode": "html",
   "itemSelector": ".news-list > .news-item",
   "linkSelector": "h2 a",
   "titleSelector": "h2 a",
   "publishedAtSelector": "time",
-  "allowUrlPrefixes": ["http://127.0.0.1:8787/posts/"]
+  "allowUrlPrefixes": ["https://caovanhieu628-byte.github.io/dramahot/posts/"]
 }
 ```
 
 ```json
 {
-  "url": "http://127.0.0.1:8787/news.json",
+  "url": "https://caovanhieu628-byte.github.io/dramahot/news.json",
   "mode": "json_api",
   "itemsPath": "data.items",
   "titlePaths": ["title"],
-  "urlTemplate": "http://127.0.0.1:8787/posts/{id}",
+  "urlTemplate": "https://caovanhieu628-byte.github.io/dramahot/posts/{id}",
   "summaryPaths": ["summary"],
   "publishedAtPath": "published_at",
   "externalIdPath": "id"
@@ -181,8 +181,8 @@ http.createServer((req, res) => {
 
 | 标题 | 原文链接 | 预览 API 的 publishedAt |
 |---|---|---|
-| 第一条示例新闻 | `http://127.0.0.1:8787/posts/first` | `2026-10-01T01:00:00.000Z` |
-| 第二条示例新闻 | `http://127.0.0.1:8787/posts/second` | `2026-10-01T02:00:00.000Z` |
+| 第一条示例新闻 | `https://caovanhieu628-byte.github.io/dramahot/posts/first` | `2026-10-01T01:00:00.000Z` |
+| 第二条示例新闻 | `https://caovanhieu628-byte.github.io/dramahot/posts/second` | `2026-10-01T02:00:00.000Z` |
 
 可以把 HTML 的 `itemSelector` 暂改成 `.news-list` 对照：只会返回第一条。改回 `.news-list > .news-item` 后恢复两条，这就是“列表容器”和“每条新闻”的区别。
 

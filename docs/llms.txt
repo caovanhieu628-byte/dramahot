@@ -4,28 +4,28 @@
 
 ## 给 Agent 的接入方式
 
-全部匿名只读、无需 API Key，版本统一为 4.0.0。选法和配置见 [Agent 接入页](http://172.17.71.100:3000/agent)。
+全部匿名只读、无需 API Key，版本统一为 4.0.0。选法和配置见 [Agent 接入页](https://caovanhieu628-byte.github.io/dramahot/agent)。
 
-- [给 Agent 的使用说明](http://172.17.71.100:3000/api/v1/agent): 按问题列出该请求的地址，返回整理好的中文 Markdown 和回答提示；Agent 读它就能查
-- [MCP Server](http://172.17.71.100:3000/api/mcp): 远程 Streamable HTTP，版本 4.0.0；提供 dramahot_get_latest、dramahot_search、dramahot_get_hot_topics、dramahot_get_story、dramahot_get_daily、dramahot_get_weekly、dramahot_get_monthly、dramahot_get_drama_rank 8 个只读工具，和给 Agent 的使用说明里的能力一一对应、回答同源
-- [精选摘要 RSS（推荐）](http://172.17.71.100:3000/feed.xml): 最新 50 条 DramaHOT 精选摘要，附站内阅读与原文链接；想在阅读器里直接看全文，可改订 /feed/full.xml。
-- [精选全文 RSS（按需）](http://172.17.71.100:3000/feed/full.xml): 最新 50 条 DramaHOT 精选；允许转载的来源会直接附上全文，其余提供摘要与阅读链接。
-- [全部动态 RSS](http://172.17.71.100:3000/feed/all.xml): 最近 7 天发布的短剧动态，按发布时间倒序，已过滤重复和低价值内容。
-- [日报 RSS](http://172.17.71.100:3000/feed/daily.xml): DramaHOT 每天 08:00（北京时间）发布的精编日报，保留最近 30 期。
-- [周报 RSS](http://172.17.71.100:3000/feed/weekly.xml): DramaHOT 每周一 10:00（北京时间）发布的周报：整理自上周日报的大事，按栏目归类并附总述，保留最近 12 期。
-- [分类 RSS](http://172.17.71.100:3000/feed/category/breakdown.xml): 按分类订阅精选，slug 支持 industry / platform / models / hits / breakdown / craft
-- [OpenAPI 规范](http://172.17.71.100:3000/openapi-v1.json): REST API 的机器可读定义（版本 4.0.0，路径是 /api/v1）
-- [公开 API · 最近资讯](http://172.17.71.100:3000/api/v1/items): JSON，支持 mode=selected/all、window=24h/7d、by=timeline/published（时间口径：默认与网页一致的时间轴，对账原文发布时间用 published）、category、q、limit 与 cursor
-- [公开 API · 当前热点](http://172.17.71.100:3000/api/v1/hot-topics): 热点榜 Top 10；每条含从 1 开始的 rank 与 storyPublicId，不返回热度值，links.story 指向事件页
-- [公开 API · 事件详情](http://172.17.71.100:3000/api/v1/stories/{publicId}): 事件报道时间线 + 随演化更新的 AI 综述；publicId 只来自 hot-topics 的 storyPublicId 或事件间引用，不要猜测
-- [公开 API · 最新日报](http://172.17.71.100:3000/api/v1/dailies/latest): 最新一期结构化日报
-- [公开 API · 日报列表](http://172.17.71.100:3000/api/v1/dailies): 历史日报索引；指定日期使用 /api/v1/dailies/{YYYY-MM-DD}。撤稿会移除引用，缓存过期后须带 If-None-Match 验证更新
-- [公开 API · 最新周报](http://172.17.71.100:3000/api/v1/weeklies/latest): 最新一期结构化周报：头条、总述、按栏目分好的一周重点（从当周日报中选出）
-- [公开 API · 周报列表](http://172.17.71.100:3000/api/v1/weeklies): 历史周报索引；指定一周使用 /api/v1/weeklies/{YYYY-Www}（ISO 周，例如 2026-W39）
-- [公开 API · 当前全部精选](http://172.17.71.100:3000/api/v1/selected/snapshot): 首次完整快照；后续使用响应 cursor 调 selected/changes
-- [公开 API · 精选增量](http://172.17.71.100:3000/api/v1/selected/changes): 只返回新增、修改和撤选，不按发布时间猜窗口
-- [使用规则](http://172.17.71.100:3000/terms)
-- [隐私说明](http://172.17.71.100:3000/privacy)
+- [给 Agent 的使用说明](https://caovanhieu628-byte.github.io/dramahot/api/v1/agent): 按问题列出该请求的地址，返回整理好的中文 Markdown 和回答提示；Agent 读它就能查
+- [MCP Server](https://caovanhieu628-byte.github.io/dramahot/api/mcp): 远程 Streamable HTTP，版本 4.0.0；提供 dramahot_get_latest、dramahot_search、dramahot_get_hot_topics、dramahot_get_story、dramahot_get_daily、dramahot_get_weekly、dramahot_get_monthly、dramahot_get_drama_rank 8 个只读工具，和给 Agent 的使用说明里的能力一一对应、回答同源
+- [精选摘要 RSS（推荐）](https://caovanhieu628-byte.github.io/dramahot/feed.xml): 最新 50 条 DramaHOT 精选摘要，附站内阅读与原文链接；想在阅读器里直接看全文，可改订 /feed/full.xml。
+- [精选全文 RSS（按需）](https://caovanhieu628-byte.github.io/dramahot/feed/full.xml): 最新 50 条 DramaHOT 精选；允许转载的来源会直接附上全文，其余提供摘要与阅读链接。
+- [全部动态 RSS](https://caovanhieu628-byte.github.io/dramahot/feed/all.xml): 最近 7 天发布的短剧动态，按发布时间倒序，已过滤重复和低价值内容。
+- [日报 RSS](https://caovanhieu628-byte.github.io/dramahot/feed/daily.xml): DramaHOT 每天 08:00（北京时间）发布的精编日报，保留最近 30 期。
+- [周报 RSS](https://caovanhieu628-byte.github.io/dramahot/feed/weekly.xml): DramaHOT 每周一 10:00（北京时间）发布的周报：整理自上周日报的大事，按栏目归类并附总述，保留最近 12 期。
+- [分类 RSS](https://caovanhieu628-byte.github.io/dramahot/feed/category/breakdown.xml): 按分类订阅精选，slug 支持 industry / platform / models / hits / breakdown / craft
+- [OpenAPI 规范](https://caovanhieu628-byte.github.io/dramahot/openapi-v1.json): REST API 的机器可读定义（版本 4.0.0，路径是 /api/v1）
+- [公开 API · 最近资讯](https://caovanhieu628-byte.github.io/dramahot/api/v1/items): JSON，支持 mode=selected/all、window=24h/7d、by=timeline/published（时间口径：默认与网页一致的时间轴，对账原文发布时间用 published）、category、q、limit 与 cursor
+- [公开 API · 当前热点](https://caovanhieu628-byte.github.io/dramahot/api/v1/hot-topics): 热点榜 Top 10；每条含从 1 开始的 rank 与 storyPublicId，不返回热度值，links.story 指向事件页
+- [公开 API · 事件详情](https://caovanhieu628-byte.github.io/dramahot/api/v1/stories/{publicId}): 事件报道时间线 + 随演化更新的 AI 综述；publicId 只来自 hot-topics 的 storyPublicId 或事件间引用，不要猜测
+- [公开 API · 最新日报](https://caovanhieu628-byte.github.io/dramahot/api/v1/dailies/latest): 最新一期结构化日报
+- [公开 API · 日报列表](https://caovanhieu628-byte.github.io/dramahot/api/v1/dailies): 历史日报索引；指定日期使用 /api/v1/dailies/{YYYY-MM-DD}。撤稿会移除引用，缓存过期后须带 If-None-Match 验证更新
+- [公开 API · 最新周报](https://caovanhieu628-byte.github.io/dramahot/api/v1/weeklies/latest): 最新一期结构化周报：头条、总述、按栏目分好的一周重点（从当周日报中选出）
+- [公开 API · 周报列表](https://caovanhieu628-byte.github.io/dramahot/api/v1/weeklies): 历史周报索引；指定一周使用 /api/v1/weeklies/{YYYY-Www}（ISO 周，例如 2026-W39）
+- [公开 API · 当前全部精选](https://caovanhieu628-byte.github.io/dramahot/api/v1/selected/snapshot): 首次完整快照；后续使用响应 cursor 调 selected/changes
+- [公开 API · 精选增量](https://caovanhieu628-byte.github.io/dramahot/api/v1/selected/changes): 只返回新增、修改和撤选，不按发布时间猜窗口
+- [使用规则](https://caovanhieu628-byte.github.io/dramahot/terms)
+- [隐私说明](https://caovanhieu628-byte.github.io/dramahot/privacy)
 
 ## 用得省、跑得快（写接入代码时请照做）
 
@@ -36,24 +36,24 @@
 
 ## 网站主要页面
 
-- [首页 · 精选](http://172.17.71.100:3000/): 每日短剧精选动态
-- [短剧热点榜](http://172.17.71.100:3000/hot): 过去 48 小时内被多个独立信源共同讨论的短剧事件；可进入事件页查看最新进展、热度变化、报道时间线和 AI 综述
-- [全部动态](http://172.17.71.100:3000/all): 全量短剧资讯流，可按分类筛选
-- [短剧日报](http://172.17.71.100:3000/daily): 每日短剧行业精编汇总
-- [日报存档](http://172.17.71.100:3000/daily/archive): 历史短剧日报归档
-- [短剧周报](http://172.17.71.100:3000/weekly): 每周短剧行业综合回顾（含往期）；也可用 /api/v1/weeklies、给 Agent 的 /api/v1/agent/weekly、MCP 工具 dramahot_get_weekly 读取，或用 /feed/weekly.xml 订阅
-- [主题](http://172.17.71.100:3000/topics): 按平台与出品方、题材与品类、内容与制作追踪短剧最新动态（6 个主题，下一节逐个列出）
+- [首页 · 精选](https://caovanhieu628-byte.github.io/dramahot/): 每日短剧精选动态
+- [短剧热点榜](https://caovanhieu628-byte.github.io/dramahot/hot): 过去 48 小时内被多个独立信源共同讨论的短剧事件；可进入事件页查看最新进展、热度变化、报道时间线和 AI 综述
+- [全部动态](https://caovanhieu628-byte.github.io/dramahot/all): 全量短剧资讯流，可按分类筛选
+- [短剧日报](https://caovanhieu628-byte.github.io/dramahot/daily): 每日短剧行业精编汇总
+- [日报存档](https://caovanhieu628-byte.github.io/dramahot/daily/archive): 历史短剧日报归档
+- [短剧周报](https://caovanhieu628-byte.github.io/dramahot/weekly): 每周短剧行业综合回顾（含往期）；也可用 /api/v1/weeklies、给 Agent 的 /api/v1/agent/weekly、MCP 工具 dramahot_get_weekly 读取，或用 /feed/weekly.xml 订阅
+- [主题](https://caovanhieu628-byte.github.io/dramahot/topics): 按平台与出品方、题材与品类、内容与制作追踪短剧最新动态（6 个主题，下一节逐个列出）
 
 ## 主题：各公司与题材与品类的最新动态
 
 每个主题页持续更新最新精选。
 
-- [红果短剧](http://172.17.71.100:3000/topics/hongguo): 红果免费短剧/漫剧的分账规则、保底与激励、AI 剧政策、榜单与用户规模，以及它在免费短剧里的份额变化。
-- [漫剧](http://172.17.71.100:3000/topics/manju): 漫剧与仿真人 AI 剧的成本结构、产能、爆款率与平台扶持。
-- [出海](http://172.17.71.100:3000/topics/chuhai): 短剧出海的地区、App、本地化与投流打法，以及海外市场格局。
-- [爆款](http://172.17.71.100:3000/topics/hits): 热播与收入榜的变动，破亿作品的成绩、分账与回本情况。
-- [政策监管](http://172.17.71.100:3000/topics/policy): 备案、审核、AI 标识、版权与盗脸治理等监管动向。
-- [行业动态](http://172.17.71.100:3000/topics/industry): 投流买量、融资并购、人事与竞争格局的变化。
+- [红果短剧](https://caovanhieu628-byte.github.io/dramahot/topics/hongguo): 红果免费短剧/漫剧的分账规则、保底与激励、AI 剧政策、榜单与用户规模，以及它在免费短剧里的份额变化。
+- [漫剧](https://caovanhieu628-byte.github.io/dramahot/topics/manju): 漫剧与仿真人 AI 剧的成本结构、产能、爆款率与平台扶持。
+- [出海](https://caovanhieu628-byte.github.io/dramahot/topics/chuhai): 短剧出海的地区、App、本地化与投流打法，以及海外市场格局。
+- [爆款](https://caovanhieu628-byte.github.io/dramahot/topics/hits): 热播与收入榜的变动，破亿作品的成绩、分账与回本情况。
+- [政策监管](https://caovanhieu628-byte.github.io/dramahot/topics/policy): 备案、审核、AI 标识、版权与盗脸治理等监管动向。
+- [行业动态](https://caovanhieu628-byte.github.io/dramahot/topics/industry): 投流买量、融资并购、人事与竞争格局的变化。
 
 ## 使用说明
 
