@@ -21,25 +21,19 @@ import{n as e}from"./rolldown-runtime-WkwZ5CU-.js";import{A as t,M as n,P as r,n
     // 解析成站内路径 + 查询串
     var abs = a.href.replace(/^https?:\/\/[^/]+/, "");
     var q = abs.indexOf("?");
-    var pathPart = (q < 0 ? abs : abs.slice(0, q)).replace(PREFIX, "").replace(/^\/+|\/+$/g, "");
-    var qs = q < 0 ? "" : abs.slice(q + 1);
+    if (q < 0) return;   // 没有查询串：交给 React Router（.data 已导出，SPA 正常）
+    var pathPart = abs.slice(0, q).replace(PREFIX, "").replace(/^\/+|\/+$/g, "");
+    var qs = abs.slice(q + 1);
 
-    // B. 筛选类 → 跳到导出的静态筛选页
-    if (qs) {
-      var key = (pathPart === "buzz" ? "buzz?" : "?") + qs;
-      var target = FILTERS[key];
-      if (target) {
-        e.preventDefault();
-        e.stopImmediatePropagation();
-        window.location.assign(PREFIX + "/" + target + "/");
-        return;
-      }
-    }
-
-    // A. 其余站内链接 → 整页跳转（不走客户端路由）
+    // 筛选类 → 跳到导出的静态筛选页。
+    // 查询串在静态站没有对应文件，交给 React Router 只会拿到同一个 HTML、内容不变。
+    // 注意这不是"绕开路由"，而是把这类地址映射到真实存在的静态页。
+    var key = (pathPart === "buzz" ? "buzz?" : "?") + qs;
+    var target = FILTERS[key];
+    if (!target) return;
     e.preventDefault();
     e.stopImmediatePropagation();
-    window.location.assign(a.href);
+    window.location.assign(PREFIX + "/" + target + "/");
   }, true);
 })();
 /* nav-unified-end */

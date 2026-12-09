@@ -9,6 +9,28 @@
     <ttl>30</ttl>
     <generator>DramaHOT (https://caovanhieu628-byte.github.io/dramahot/agent)</generator>
     <item>
+      <title><![CDATA[生数科技开源 Vidu S3 实时视频模型，支持 1080p 实时输出]]></title>
+      <link>https://caovanhieu628-byte.github.io/dramahot/items/wpd40plffwmvt78kt5wyhkvgh</link>
+      <description><![CDATA[<p>生数科技宣布开源 Vidu S3 实时视频模型，角色表情与口型更自然，动作与声音保持一致。该模型在消费级 GPU 多卡协同下实现 1080p 实时输出，多步指令全部完成率 56.93%，为对比基线模型的 2.6 倍。官方称在 StreamEval 榜单的数字人对话、数字人表演、指令编辑、参考编辑四个任务中综合分均排第一，声音、文字、图片等指令通道全部开放。</p>
+<p>🔗 <a href="https://www.ithome.com/1/038/998.htm">阅读原文</a></p>
+<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/items/wpd40plffwmvt78kt5wyhkvgh">https://caovanhieu628-byte.github.io/dramahot/items/wpd40plffwmvt78kt5wyhkvgh</a></p>]]></description>
+      <category>视频与生成模型</category>
+      <pubDate>Wed, 09 Dec 2026 01:40:12 GMT</pubDate>
+      <guid isPermaLink="false">wpd40plffwmvt78kt5wyhkvgh</guid>
+      <author>noreply@caovanhieu628-byte.github.io (IT之家)</author>
+    </item>
+    <item>
+      <title><![CDATA[谷歌发布 Nano Banana 3 图像模型，支持分层编辑与透明背景输出]]></title>
+      <link>https://caovanhieu628-byte.github.io/dramahot/items/s8zjzrd252ljcizzkokorlqjr</link>
+      <description><![CDATA[<p>谷歌于当地时间 12 月 8 日正式推出图像模型 Nano Banana 3，主打更精细的创作控制，支持对象隔离、任意图像拆分为图层、十六进制色号改色与透明背景输出。</p>
+<p>🔗 <a href="https://www.ithome.com/1/038/949.htm">阅读原文</a></p>
+<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/items/s8zjzrd252ljcizzkokorlqjr">https://caovanhieu628-byte.github.io/dramahot/items/s8zjzrd252ljcizzkokorlqjr</a></p>]]></description>
+      <category>视频与生成模型</category>
+      <pubDate>Tue, 08 Dec 2026 17:16:49 GMT</pubDate>
+      <guid isPermaLink="false">s8zjzrd252ljcizzkokorlqjr</guid>
+      <author>noreply@caovanhieu628-byte.github.io (IT之家)</author>
+    </item>
+    <item>
       <title><![CDATA[Vidu S3 开源实测：数字人实时对话与视频编辑能力]]></title>
       <link>https://caovanhieu628-byte.github.io/dramahot/items/bbb6thetk7f0wguy7fkh3fib7</link>
       <description><![CDATA[<p>生数科技开源实时视频模型 Vidu S3，开发者可接入 API 或本地部署权重。作者实测用 40 张参考图和知识库捏出可实时对话的雷神索尔，角色在十分钟交流中保持形象与口型同步，还能中途追加指令让手中出现道具。S3 同时支持虚拟换装、角色替换、局部编辑与全画面特效，训练数据中扩充了影视剧对白和短剧一说一听的互动反应。</p>
@@ -72,6 +94,17 @@
       <category>行业热点</category>
       <pubDate>Tue, 08 Dec 2026 05:08:00 GMT</pubDate>
       <guid isPermaLink="false">mh3vfw8j6ogy9bfsu99pgwfpj</guid>
+      <author>noreply@caovanhieu628-byte.github.io (全网媒体 · 短剧)</author>
+    </item>
+    <item>
+      <title><![CDATA[工人日报评短剧扎堆改名：别把整改做成文字游戏]]></title>
+      <link>https://caovanhieu628-byte.github.io/dramahot/items/slsojno1hicx3igl3ijmfmjxw</link>
+      <description><![CDATA[<p>国家广播电视总局召开微短剧专项治理推进会，部署清除有害微短剧、整治拜金炫富与不良婚恋等乱象后，一批平台剧集扎堆更换标题，如“富二代”改成“绷着架子”、“财神”改成“福星”。</p>
+<p>🔗 <a href="https://www.thepaper.cn/newsDetail_forward_34651288">阅读原文</a></p>
+<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/items/slsojno1hicx3igl3ijmfmjxw">https://caovanhieu628-byte.github.io/dramahot/items/slsojno1hicx3igl3ijmfmjxw</a></p>]]></description>
+      <category>行业热点</category>
+      <pubDate>Tue, 08 Dec 2026 03:13:00 GMT</pubDate>
+      <guid isPermaLink="false">slsojno1hicx3igl3ijmfmjxw</guid>
       <author>noreply@caovanhieu628-byte.github.io (全网媒体 · 短剧)</author>
     </item>
     <item>
@@ -523,39 +556,6 @@
       <category>行业热点</category>
       <pubDate>Thu, 03 Dec 2026 10:09:26 GMT</pubDate>
       <guid isPermaLink="false">igp5ax3ljix0geqoi7mn818qs</guid>
-      <author>noreply@caovanhieu628-byte.github.io (36氪 · 短剧)</author>
-    </item>
-    <item>
-      <title><![CDATA[MiniMax 发布 2.74 万亿参数 M4 大模型，实测对比 GPT 与 Claude]]></title>
-      <link>https://caovanhieu628-byte.github.io/dramahot/items/psvb5if0uizw1knrvwx065adx</link>
-      <description><![CDATA[<p>MiniMax 发布新一代旗舰大模型 M4，总参数 2.74T、激活参数 66B，上下文窗口 100 万 Token，支持文字、图片、视频输入，不久后将开源。技术报告显示其在华为昇腾 950DT 上单芯片每秒 1589 Token 吞吐，API 价格为每百万 Token 输入 5 元、输出 20 元、缓存命中 0.3 元。</p>
-<p>🔗 <a href="https://news.qq.com/rain/a/20261204A0547L00">阅读原文</a></p>
-<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/items/psvb5if0uizw1knrvwx065adx">https://caovanhieu628-byte.github.io/dramahot/items/psvb5if0uizw1knrvwx065adx</a></p>]]></description>
-      <category>视频与生成模型</category>
-      <pubDate>Thu, 03 Dec 2026 09:53:00 GMT</pubDate>
-      <guid isPermaLink="false">psvb5if0uizw1knrvwx065adx</guid>
-      <author>noreply@caovanhieu628-byte.github.io (全网媒体 · 视频大模型)</author>
-    </item>
-    <item>
-      <title><![CDATA[字节拆解即梦：剪映系划归支颖，模型团队向Seedance负责人汇报]]></title>
-      <link>https://caovanhieu628-byte.github.io/dramahot/items/nwekg4sd14qmvfwik6cluq2tl</link>
-      <description><![CDATA[<p>12月初字节剪映系完成组织调整，剪映、CapCut、即梦、Dreamina、醒图整体交由TikTok产品与运营负责人支颖负责，支持即梦的模型算法团队改为向Seedance负责人曾妍汇报，张楠转任内部顾问。</p>
-<p>🔗 <a href="https://www.tmtpost.com/8226891.html">阅读原文</a></p>
-<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/items/nwekg4sd14qmvfwik6cluq2tl">https://caovanhieu628-byte.github.io/dramahot/items/nwekg4sd14qmvfwik6cluq2tl</a></p>]]></description>
-      <category>行业热点</category>
-      <pubDate>Thu, 03 Dec 2026 08:11:22 GMT</pubDate>
-      <guid isPermaLink="false">nwekg4sd14qmvfwik6cluq2tl</guid>
-      <author>noreply@caovanhieu628-byte.github.io (钛媒体)</author>
-    </item>
-    <item>
-      <title><![CDATA[8亿人看短剧，短剧女主日薪从3000元跌到300元]]></title>
-      <link>https://caovanhieu628-byte.github.io/dramahot/items/d2epidf4ocfgjs326gll7qf73</link>
-      <description><![CDATA[<p>36氪梳理短剧行业收缩：截至今年5月微短剧用户占网民66.7%、月人均使用26.9小时，但真人短剧开机量在2026年一季度同比跌约75%。演员端报价从两年前女主日薪3000元降到1000至1500元，甚至出现100元一天，有演员转去摆摊卖柠檬茶。文章把这归因于平台靠广告变现、内容越便宜买得越多，今年上半年全网新上线AI短剧超22万部、破亿率不到0.5%。</p>
-<p>🔗 <a href="https://36kr.com/p/4095958565733128">阅读原文</a></p>
-<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/items/d2epidf4ocfgjs326gll7qf73">https://caovanhieu628-byte.github.io/dramahot/items/d2epidf4ocfgjs326gll7qf73</a></p>]]></description>
-      <category>行业热点</category>
-      <pubDate>Thu, 03 Dec 2026 04:19:03 GMT</pubDate>
-      <guid isPermaLink="false">d2epidf4ocfgjs326gll7qf73</guid>
       <author>noreply@caovanhieu628-byte.github.io (36氪 · 短剧)</author>
     </item>
   </channel>

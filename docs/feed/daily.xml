@@ -9,6 +9,21 @@
     <ttl>30</ttl>
     <generator>DramaHOT (https://caovanhieu628-byte.github.io/dramahot/agent)</generator>
     <item>
+      <title><![CDATA[DramaHOT 日报 · 2026-12-09 — Vidu S3 开源实测：数字人实时对话与视频编辑能力]]></title>
+      <link>https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-09</link>
+      <description><![CDATA[<p>生数科技开源实时视频模型 Vidu S3，开发者可接入 API 或本地部署权重。作者实测用 40 张参考图和知识库捏出可实时对话的雷神索尔，角色在十分钟交流中保持形象与口型同步，还能中途追加指令让手中出现道具。S3 同时支持虚拟换装、角色替换、局部编辑与全画面特效，训练数据中扩充了影视剧对白和短剧一说一听的互动反应。</p>
+<p><strong>行业热点</strong></p>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/elavhcptj1q1h3ef1hqbhwmqo">36氪深氪：没有字节跳动的短剧出海，投流与供给如何内卷</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/ppjhkrelskj4ats5l4u1ta58n">36氪复盘短剧出海：没有字节跳动的市场里，AI剧红利只赚了三个月</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/znlr50n3djr3e3jy5eymz5vtn">抖音要求三集以上微短剧合集完成备案</a></li></ul>
+<p><strong>视频与生成模型</strong></p>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/bbb6thetk7f0wguy7fkh3fib7">Vidu S3 开源实测：数字人实时对话与视频编辑能力</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/s8zjzrd252ljcizzkokorlqjr">谷歌发布 Nano Banana 3 图像模型，支持分层编辑与透明背景输出</a></li><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/xqf93bhyaj6e4b3cwthx3555r">匿名模型Black Falcon盲测跑分超Seedance 2.5，阿里发布HappyWan</a></li></ul>
+<p><strong>爆款与拆解</strong></p>
+<ul><li><a href="https://caovanhieu628-byte.github.io/dramahot/items/yrvx5rfm4hoq5lv8x60sdibwg">Gamehaus 旗下 AI 短剧平台 Anamana 半月流水超 100 万美元</a></li></ul>
+<p>via DramaHOT · <a href="https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-09">https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-09</a></p>]]></description>
+      <pubDate>Wed, 09 Dec 2026 00:00:32 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-09</guid>
+      <author>noreply@caovanhieu628-byte.github.io (DramaHOT)</author>
+    </item>
+    <item>
       <title><![CDATA[DramaHOT 日报 · 2026-12-08 — 阿里巴巴推出 AI 视频生成模型 HappyWan，单次直出 45 秒、API 最低每秒 0.3 元]]></title>
       <link>https://caovanhieu628-byte.github.io/dramahot/daily/2026-12-08</link>
       <description><![CDATA[<p>阿里巴巴推出新一代 AI 视频生成模型 HappyWan，支持单次原生生成最长 45 秒视频，一次最多接收 70 个参考素材。API 价格最低每秒 0.3 元，按 45 秒计算一段成片 13.5 元起。模型已在官网、千问 AI 平台、千问办公、千问 App、LibTV 及 Flova 上线，支持数十种语言与时间戳精准编辑。</p>
